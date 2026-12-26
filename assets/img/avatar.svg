@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="15 12 370 370" role="img" aria-label="Illustrated portrait of Xinyuan Zhang">
+  <rect x="15" y="12" width="370" height="370" fill="#e7e3f8"/>
+
+  <!-- arrow worn as a hairpin -->
+  <g transform="rotate(-18 200 68)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 68H268" stroke="#a8733f" stroke-width="5"/>
+    <path d="M136 60 118 68l18 8z" fill="#56607d" stroke="#56607d" stroke-width="3"/>
+    <path d="M248 68l9-11h22l-8 11 8 11h-22z" fill="#f08fae" stroke="#f08fae" stroke-width="2"/>
+    <path d="M250 68h22" stroke="#a83a62" stroke-width="3"/>
+  </g>
+
+  <!-- bun and long hair behind -->
+  <ellipse cx="200" cy="70" rx="35" ry="29" fill="#262f4f"/>
+  <path d="M180 64c11-13 32-13 42 1M176 78c13-9 35-9 48 0" fill="none" stroke="#465078" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 86c-58 0-88 40-88 96 0 54-4 98-22 144 60 24 160 24 220 0-18-46-22-90-22-144 0-56-30-96-88-96z" fill="#262f4f"/>
+
+  <!-- neck and tee -->
+  <path d="M174 244h52v44c0 32-52 32-52 0z" fill="#f3c9b5"/>
+  <path d="M166 286c-34 8-78 16-96 38-16 20-22 46-24 76h308c-2-30-8-56-24-76-18-22-62-30-96-38-6 26-62 26-68 0z" fill="#ffdf6b"/>
+  <path d="M166 287c7 33 61 33 68 0" fill="none" stroke="#edc23f" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- key pendant -->
+  <path d="M170 296c6 20 18 32 30 36 12-4 24-16 30-36" fill="none" stroke="#2e659f" stroke-width="2.5"/>
+  <g fill="none" stroke="#2e659f" stroke-width="5" stroke-linecap="round">
+    <circle cx="200" cy="341" r="8"/>
+    <path d="M200 350v20M200 361h8M200 370h6"/>
+  </g>
+
+  <!-- face -->
+  <path d="M132 178c0 62 34 98 68 98s68-36 68-98c0-46-28-68-68-68s-68 22-68 68z" fill="#fde3d6"/>
+  <ellipse cx="161" cy="224" rx="13" ry="8" fill="#f8b7c0" opacity=".7"/>
+  <ellipse cx="239" cy="224" rx="13" ry="8" fill="#f8b7c0" opacity=".7"/>
+  <ellipse cx="173" cy="202" rx="7" ry="9" fill="#262f4f"/>
+  <ellipse cx="227" cy="202" rx="7" ry="9" fill="#262f4f"/>
+  <path d="M160 198c5-8 18-9 24-3M240 198c-5-8-18-9-24-3" fill="none" stroke="#262f4f" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="175.5" cy="198.5" r="2.3" fill="#fff"/>
+  <circle cx="229.5" cy="198.5" r="2.3" fill="#fff"/>
+  <path d="M199 219c-3 4-2 6 3 6" fill="none" stroke="#e3a58f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M184 241c8 10 24 10 32 0" fill="none" stroke="#c4506c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- soft bangs -->
+  <path d="M200 86c-46 0-76 30-76 84l8 16c6-4 10-12 14-20 3 8 12 11 18 4 5 9 15 10 20 1 4 8 12 9 17 1 6 8 15 7 18-1 6 8 15 7 19-1 5 6 13 5 16-4 4 8 8 16 14 20l8-16c0-54-30-84-76-84z" fill="#262f4f"/>
+  <path d="M164 168c-1-10 1-20 5-28M184 169c0-10 1-18 3-26M219 169c0-10-2-18-4-26M238 167c0-10-3-19-7-27" fill="none" stroke="#465078" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M142 134c10-18 26-28 44-31" fill="none" stroke="#465078" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- side locks, mirrored -->
+  <g id="lock">
+    <path d="M124 140l-12 42c0 22-2 42-4 62-2 28-6 50-16 74 24 4 38-6 44-24 8-26-2-52-4-80-1-16 2-28 8-40z" fill="#262f4f"/>
+    <path d="M124 208c1 32-3 60-12 86" fill="none" stroke="#465078" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <use href="#lock" xlink:href="#lock" transform="matrix(-1 0 0 1 400 0)"/>
+</svg>
