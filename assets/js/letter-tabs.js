@@ -28,6 +28,8 @@
   }
 
   function select(index, reveal = false) {
+    // The stylesheet recolors the whole page to match the open section.
+    document.documentElement.dataset.section = headings[index].id;
     panels.forEach((panel, current) => {
       const selected = current === index;
       if (!selected && !panel.hidden) {
